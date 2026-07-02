@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #3c3c8c;
+  --color-brand-secondary: #202090;
+  --color-brand-dark: #040404;
+  --color-brand-light: #f4f4fa;
+  --color-brand-accent: #9b9be0;
+  --color-brand-gold: #d97706;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer utilities {
+  .bg-mandala-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233c3c8c' fill-opacity='0.05'%3E%3Cpath d='M30 60C13.431 60 0 46.569 0 30S13.431 0 30 0s30 13.431 30 30-13.431 30-30 30zm0-4c14.359 0 26-11.641 26-26S44.359 4 30 4 4 15.641 4 30s11.641 26 26 26zm0-12c7.732 0 14-6.268 14-14S37.732 16 30 16 16 22.268 16 30s6.268 14 14 14z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+}

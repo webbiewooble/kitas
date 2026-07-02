@@ -1,0 +1,6 @@
+{
+  "name": "Kita Water Treatment",
+  "description": "Professional homepage for a premium water treatment and purification service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
