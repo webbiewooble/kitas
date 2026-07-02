@@ -1,13 +1,690 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
+    <title>Kita Systems India | Advanced Stainless Steel Water Treatment</title>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
   </head>
-  <body>
-    <div id="root"></div>
+  <body class="min-h-screen bg-brand-light text-slate-800 font-sans selection:bg-brand-gold/30 selection:text-brand-primary">
+    
+    <!-- Top Contact Bar -->
+    <div class="bg-brand-primary text-white py-2.5 px-6 border-b border-brand-secondary text-xs sm:text-sm tracking-wide relative z-50">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+          <span class="flex items-center gap-1 text-brand-accent">
+            <span class="inline-block w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+            Trusted by Indian Families
+          </span>
+          <span class="hidden md:inline text-slate-300">|</span>
+          <a href="tel:18002701121" class="flex items-center gap-1.5 hover:text-brand-gold transition-colors font-semibold">
+            <i data-lucide="phone" class="w-3.5 h-3.5"></i> Toll Free: 18002701121
+          </a>
+          <span class="hidden md:inline text-slate-300">|</span>
+          <a href="tel:+919289043483" class="flex items-center gap-1.5 hover:text-brand-gold transition-colors font-semibold">
+            Mobile: +91 9289043483
+          </a>
+        </div>
+        <div class="flex items-center gap-4">
+          <a href="mailto:support@kitasystems.com" class="flex items-center gap-1.5 hover:text-brand-gold transition-colors">
+            <i data-lucide="mail" class="w-3.5 h-3.5"></i> support@kitasystems.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100 z-40 py-4">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+        <a href="#home" class="flex items-center gap-3 group">
+          <img src="/logo-1.png" alt="Kita Systems Logo" class="h-12 w-auto transition-transform duration-300 group-hover:scale-105" />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="#home" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Home</a>
+          <a href="#story" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Our Story</a>
+          <a href="#products" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Products</a>
+          <a href="#savings-calculator" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Calculator</a>
+          <a href="#technology" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Technology</a>
+          <a href="#contact" class="text-sm font-bold tracking-widest uppercase text-brand-primary hover:text-brand-gold transition-colors">Contact</a>
+          
+          <a href="#contact" class="bg-brand-primary text-white border-2 border-brand-primary hover:bg-transparent hover:text-brand-primary px-6 py-2.5 text-xs font-bold uppercase tracking-widest transition-all duration-300">
+            Enquire Now
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-primary hover:text-brand-gold transition-colors" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-8 h-8"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 overflow-hidden">
+        <div class="px-6 py-6 flex flex-col gap-4">
+          <a href="#home" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Home</a>
+          <a href="#story" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Our Story</a>
+          <a href="#products" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Products</a>
+          <a href="#savings-calculator" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Calculator</a>
+          <a href="#technology" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Technology</a>
+          <a href="#contact" class="mobile-nav-link text-brand-primary font-bold text-lg border-b border-slate-50 pb-2">Contact</a>
+          <a href="#contact" class="mobile-nav-link bg-brand-primary text-white text-center py-3.5 text-sm font-bold uppercase tracking-widest mt-2 block border-2 border-brand-primary">
+            Enquire Now
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section id="home" class="relative h-[650px] lg:h-[750px] overflow-hidden bg-brand-dark">
+      <div class="absolute inset-0 bg-mandala-pattern z-10 pointer-events-none mix-blend-screen opacity-10"></div>
+      
+      <!-- Slide Container -->
+      <div id="hero-slides-container" class="absolute inset-0">
+        <!-- Will be filled by JavaScript -->
+      </div>
+
+      <!-- Slide Indicators -->
+      <div class="absolute bottom-10 left-0 w-full z-30">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex gap-3" id="hero-indicators">
+          <!-- Will be filled by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="py-24 bg-white relative overflow-hidden">
+      <div class="absolute right-0 top-0 w-1/3 h-full bg-mandala-pattern opacity-[0.04] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-16 items-center">
+          
+          <!-- Story Image Block -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative border-l-4 border-brand-gold pl-2 pb-2">
+              <div class="aspect-[4/5] overflow-hidden bg-brand-light relative shadow-xl">
+                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1000" alt="Kita Systems Manufacturing" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" />
+                <div class="absolute inset-0 bg-brand-primary/10 mix-blend-multiply"></div>
+              </div>
+              <div class="absolute -bottom-6 -right-6 bg-brand-primary text-white p-6 shadow-2xl border border-brand-secondary">
+                <div class="font-serif text-4xl text-brand-gold font-bold">10+</div>
+                <div class="text-[10px] tracking-widest uppercase font-bold text-slate-300">Years of Integrity</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story Text Block -->
+          <div class="lg:col-span-7">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm">Welcome to KITA Systems India</span>
+              <div class="w-10 h-px bg-brand-gold"></div>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-primary mb-8 leading-tight">
+              KITA is Japanese for "happiness." It's not a tagline — it's the standard we hold every product to.
+            </h2>
+            
+            <div class="space-y-6 text-slate-600 font-light text-base sm:text-lg leading-relaxed">
+              <p>
+                We didn't start as a manufacturer. Over ten years ago, Kita began as a supplier of water treatment spare parts — the unglamorous, behind-the-scenes work that keeps other people's systems running. That work put us in close contact with industry leaders like <strong class="font-semibold text-brand-primary">Nasaka (Okaya), Blue Mount, Bluebird, and Hindware</strong>, and it gave us a front-row seat to how water treatment equipment is actually built.
+              </p>
+              <p class="border-l-2 border-brand-gold pl-4 italic text-brand-primary/90">
+                What we saw convinced us we could build it better. So we did.
+              </p>
+              <p>
+                Today, Kita Systems designs and manufactures water treatment solutions engineered to cut recurring costs and increase output — starting with a decision almost no one else in the market has made: <strong class="font-semibold text-brand-primary">building our water softeners and sand filters with stainless steel vessels</strong> instead of plastic or FRP. It's the only fully developed product of its kind available in India, and the water it treats is non-toxic by design.
+              </p>
+              <p>
+                We didn't stop at water. Our in-house team of engineers and industry veterans has gone on to build home appliances aimed at the same goal that started this company — making everyday life a little easier, a little healthier, and a little happier.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Kita Cool Interactive Section -->
+    <section id="technology" class="py-24 bg-gradient-to-br from-brand-primary to-[#0c162b] text-white relative overflow-hidden">
+      <div class="absolute inset-0 bg-mandala-pattern opacity-[0.04] pointer-events-none"></div>
+      <div class="absolute -left-32 -top-32 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -right-32 -bottom-32 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        
+        <div class="max-w-3xl mb-16">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm">A New Standard For Workplace Water</span>
+            <div class="w-10 h-px bg-brand-gold"></div>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">Why Kita Cool</h2>
+          <p class="text-slate-300 font-light text-base sm:text-lg max-w-2xl">
+            The Kita Cool RO+UV storage water cooler-purifier is not just a new feature set. It's a different standard for what a workplace water solution should do.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <!-- Left Side: Tabs Navigation -->
+          <div class="lg:col-span-5 flex flex-col gap-4" id="why-kita-tabs">
+            <!-- Filled by JS -->
+          </div>
+
+          <!-- Right Side: Content Panels -->
+          <div class="lg:col-span-7 flex" id="why-kita-content-panels">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advanced Purifiers Catalog Section -->
+    <section id="products" class="py-28 bg-white relative">
+      <div class="absolute inset-0 bg-mandala-pattern opacity-[0.01] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 gap-8">
+          <div class="max-w-2xl">
+            <span class="text-brand-gold font-bold tracking-widest uppercase text-sm block mb-3">Complete Catalog & Systems</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-primary leading-tight">Advanced Purification Range</h2>
+            <div class="w-12 h-1 bg-brand-gold mt-4 mb-4"></div>
+            <p class="text-slate-600 font-light text-base sm:text-lg">
+              Compare or request technical briefs for any of our industry-leading water treatment solutions. Built exclusively with food-grade stainless steel vessels.
+            </p>
+          </div>
+
+          <!-- Filters -->
+          <div class="flex flex-wrap gap-2 shrink-0" id="category-filters">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-24" id="products-grid">
+          <!-- Filled by JS -->
+        </div>
+
+        <!-- Interactive Savings Calculator & Free Water Test double-column -->
+        <div class="border-t border-slate-200/80 pt-24" id="savings-calculator">
+          <div class="grid lg:grid-cols-12 gap-16 items-start">
+            
+            <!-- Savings Calculator Column -->
+            <div class="lg:col-span-7 bg-slate-50 border border-slate-200 p-8 sm:p-12 relative overflow-hidden">
+              <div class="absolute -right-12 -top-12 w-32 h-32 bg-brand-gold/5 rounded-full pointer-events-none"></div>
+              <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="calculator" class="w-5 h-5 text-brand-gold"></i>
+                <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm">Commercial Savings Estimate</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-primary mb-4">Switch From 20L Jars to Kita Cool</h3>
+              <p class="text-slate-600 font-light text-sm mb-8 leading-relaxed">
+                Indian offices and workplaces spend thousands monthly buying heavy 20-litre plastic water jars. Our high-efficiency stainless steel Kita Cool RO+UV system slashes recurring costs, guarantees hygienic purity, and prevents plastic waste.
+              </p>
+
+              <!-- Form Controls -->
+              <div class="space-y-6 mb-10">
+                <div>
+                  <div class="flex justify-between text-xs font-bold uppercase tracking-wider text-brand-primary mb-2">
+                    <span>Workplace Size: <strong id="employees-val">50 Employees</strong></span>
+                  </div>
+                  <input type="range" id="employees-range" min="10" max="500" step="5" value="50" class="w-full accent-brand-primary bg-slate-200 h-1" />
+                  <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                    <span>10 employees</span>
+                    <span>500 employees</span>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-primary mb-2">Cost per 20L Jar (INR)</label>
+                    <div class="relative">
+                      <span class="absolute left-3.5 top-3 text-slate-400 text-sm font-semibold">₹</span>
+                      <input type="number" id="jar-cost-input" min="40" max="200" value="80" class="w-full bg-white border border-slate-300 pl-8 pr-4 py-2.5 text-sm font-semibold focus:outline-none focus:border-brand-primary" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-primary mb-2">Daily Water / Person (Liters)</label>
+                    <div class="flex items-center border border-slate-300 bg-white">
+                      <button id="daily-water-dec" class="px-3.5 py-2 text-slate-600 hover:bg-slate-50 transition-colors border-r border-slate-200 font-bold cursor-pointer">-</button>
+                      <span id="daily-water-val" class="flex-1 text-center text-sm font-bold text-brand-primary">2L</span>
+                      <button id="daily-water-inc" class="px-3.5 py-2 text-slate-600 hover:bg-slate-50 transition-colors border-l border-slate-200 font-bold cursor-pointer">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Financial Report Summary -->
+              <div class="grid sm:grid-cols-3 gap-4 mb-8">
+                <div class="bg-white border border-slate-200/60 p-4 text-center">
+                  <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Yearly Jar Cost</span>
+                  <span id="calc-jar-cost" class="text-lg font-bold text-red-500 font-serif">₹--</span>
+                </div>
+                <div class="bg-white border border-slate-200/60 p-4 text-center">
+                  <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Kita Cool Expense</span>
+                  <span id="calc-kita-cost" class="text-lg font-bold text-slate-600 font-serif">₹--</span>
+                </div>
+                <div class="bg-brand-primary/5 border-2 border-brand-primary/20 p-4 text-center relative overflow-hidden">
+                  <div class="absolute -right-6 -bottom-6 w-12 h-12 bg-brand-gold/10 rounded-full pointer-events-none"></div>
+                  <span class="text-[10px] font-bold text-brand-gold uppercase block mb-1">Net Yearly Savings</span>
+                  <span id="calc-net-savings" class="text-xl font-extrabold text-brand-primary font-serif">₹--</span>
+                </div>
+              </div>
+
+              <div class="bg-emerald-50 border border-emerald-200 p-4 mb-8 flex items-center gap-3.5">
+                <i data-lucide="leaf" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+                <p class="text-emerald-800 text-xs font-light leading-relaxed">
+                  <strong>Environmental Impact:</strong> Switching prevents disposal of approximately <strong id="calc-plastic-saved" class="font-semibold">--</strong> heavy plastic water containers every single year.
+                </p>
+              </div>
+
+              <!-- Cumulative SVG chart -->
+              <div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-4 flex items-center gap-1.5">
+                  <i data-lucide="bar-chart-3" class="w-4 h-4 text-brand-gold"></i>
+                  12-Month Cumulative Savings Projection
+                </h4>
+                <div class="bg-white border border-slate-200 p-4 overflow-x-auto">
+                  <div class="min-w-[440px]">
+                    <svg width="100%" height="220" viewBox="0 0 500 220" id="chart-svg" class="overflow-visible">
+                      <!-- Gridlines, Area, Path, Markers are generated dynamically -->
+                    </svg>
+                    <div class="flex justify-between items-center px-2 mt-2 text-[10px] text-slate-400 font-light">
+                      <span>Months (1-12)</span>
+                      <span>Estimated break-even within 3 to 6 months*</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 border-t border-slate-200/60 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <span class="text-xs text-slate-500 font-light">Calculations based on 25 working days/month.</span>
+                <button id="calculator-enquire-btn" class="bg-brand-primary hover:bg-brand-secondary text-white px-6 py-3 text-xs font-bold uppercase tracking-widest transition-colors duration-300 inline-flex items-center gap-2 cursor-pointer">
+                  Discuss Workplace Install <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Free On-Site Water Test Column -->
+            <div class="lg:col-span-5 bg-white border border-slate-200 p-8 sm:p-12 shadow-sm relative">
+              <div class="flex items-center gap-3 mb-4">
+                <i data-lucide="droplet" class="w-5 h-5 text-brand-gold animate-bounce"></i>
+                <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm">Safety Evaluation</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-brand-primary mb-4">Request a Free On-Site Water Test</h3>
+              <p class="text-slate-600 font-light text-sm mb-8 leading-relaxed">
+                Before choosing a purification system, understand your raw water quality. Our lab-certified engineers will visit your premises with digital TDS, hardness, pH meters, and organic pathogen screens. Completely free, no obligation.
+              </p>
+
+              <!-- Form Container -->
+              <div id="test-form-container">
+                <form id="water-test-form" class="space-y-5">
+                  <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-brand-primary mb-1.5">Contact Name *</label>
+                    <input type="text" id="test-name" required placeholder="e.g. Ramesh Kumar" class="w-full bg-slate-50 border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary bg-white transition-colors" />
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-brand-primary mb-1.5">Mobile Number *</label>
+                    <input type="tel" id="test-phone" required placeholder="e.g. +91 9876543210" class="w-full bg-slate-50 border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary bg-white transition-colors" />
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-brand-primary mb-1.5">Premises Address *</label>
+                    <textarea id="test-address" required rows="2" placeholder="Enter full address where test should be done" class="w-full bg-slate-50 border border-slate-300 p-4 text-sm focus:outline-none focus:border-brand-primary bg-white transition-colors"></textarea>
+                  </div>
+                  <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-brand-primary mb-1.5">Current Primary Water Source</label>
+                    <select id="test-source" class="w-full bg-slate-50 border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary bg-white transition-colors cursor-pointer">
+                      <option value="Borewell">Borewell (Ground Water) - High TDS</option>
+                      <option value="Municipal">Municipal (DJB) - Fluctuating path/smell</option>
+                      <option value="Tanker">Private Tanker Supply</option>
+                      <option value="Mixed">Mixed Water Source</option>
+                    </select>
+                  </div>
+
+                  <button type="submit" class="w-full bg-brand-primary hover:bg-brand-secondary text-white py-4 font-bold uppercase tracking-widest text-xs transition-colors duration-300 shadow-sm cursor-pointer">
+                    Book Free Evaluation Visit
+                  </button>
+                  <div class="text-center text-[10px] text-slate-400 font-light">
+                    Available across Delhi NCR (Delhi, Noida, Gurgaon, Ghaziabad, Faridabad).
+                  </div>
+                </form>
+              </div>
+
+              <!-- Success Message Container -->
+              <div id="test-success-container" class="hidden bg-emerald-50 border border-emerald-200 p-8 text-center text-emerald-900">
+                <i data-lucide="check-circle-2" class="w-16 h-16 text-emerald-600 mx-auto mb-4 stroke-[1.5]"></i>
+                <h4 class="font-serif text-xl font-bold mb-2">Request Confirmed!</h4>
+                <p id="test-success-msg" class="text-sm font-light leading-relaxed mb-6">
+                  Thank you! We have registered your water test request.
+                </p>
+                <button id="test-reset-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-widest px-6 py-2.5 transition-colors cursor-pointer">
+                  Request Another Test
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQs Accordion Section -->
+    <section class="py-24 bg-slate-50 border-t border-b border-slate-100">
+      <div class="max-w-4xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm block mb-3">Clear Answers</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary">Frequently Asked Questions</h2>
+          <div class="w-12 h-1 bg-brand-gold mt-4 mx-auto"></div>
+        </div>
+
+        <div class="space-y-4" id="faqs-accordion">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Callback/Inquiry Form Section (Footer Top) -->
+    <section id="contact" class="py-24 bg-white relative overflow-hidden">
+      <div class="absolute inset-0 bg-mandala-pattern opacity-[0.01] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-16 items-start">
+          
+          <!-- Contact Detail Info -->
+          <div class="lg:col-span-5">
+            <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm block mb-3">Get in Touch</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-primary mb-6">Let's Discuss Pure Water for Your Premises</h2>
+            <p class="text-slate-600 font-light text-base sm:text-lg mb-8 leading-relaxed">
+              Have specific flow requirements or source contaminants? Speak directly with our lead water quality engineer. We specialize in high-capacity stainless steel customization.
+            </p>
+
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="bg-slate-100 p-3 text-brand-primary">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary uppercase tracking-wider mb-1">Corporate Office & Factory</h4>
+                  <p class="text-slate-500 font-light text-sm leading-relaxed">
+                    A-108, Gali No. 4, Sonia Vihar,<br />
+                    Near Radha Swami, Sabhapur,<br />
+                    Delhi - 110094
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="bg-slate-100 p-3 text-brand-primary">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary uppercase tracking-wider mb-1">Contact Numbers</h4>
+                  <p class="text-slate-500 font-light text-sm leading-relaxed">
+                    Toll Free: <a href="tel:18002701121" class="hover:text-brand-gold transition-colors font-semibold">18002701121</a><br />
+                    Mobile: <a href="tel:+919289043483" class="hover:text-brand-gold transition-colors font-semibold">+91 9289043483</a>, <a href="tel:+919958043483" class="hover:text-brand-gold transition-colors font-semibold">+91 9958043483</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="bg-slate-100 p-3 text-brand-primary">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-brand-primary uppercase tracking-wider mb-1">Email Coordinates</h4>
+                  <p class="text-slate-500 font-light text-sm">
+                    Sales: <a href="mailto:sales@kitasystems.com" class="hover:text-brand-gold transition-colors">sales@kitasystems.com</a><br />
+                    Support: <a href="mailto:support@kitasystems.com" class="hover:text-brand-gold transition-colors">support@kitasystems.com</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Callback Form Block -->
+          <div class="lg:col-span-7 bg-slate-50 border border-slate-200 p-8 sm:p-12">
+            <h3 class="font-serif text-2xl font-bold text-brand-primary mb-6">Request a Quick Callback</h3>
+            
+            <!-- Callback Form Container -->
+            <div id="contact-form-container">
+              <form id="callback-form" class="space-y-6">
+                <div class="grid sm:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-brand-primary mb-2">Your Name *</label>
+                    <input type="text" id="contact-name" required placeholder="e.g. Rajesh Sharma" class="w-full bg-white border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold uppercase tracking-widest text-brand-primary mb-2">Phone Number *</label>
+                    <input type="tel" id="contact-phone" required placeholder="e.g. +91 98765 43210" class="w-full bg-white border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-widest text-brand-primary mb-2">Email Address</label>
+                  <input type="email" id="contact-email" placeholder="e.g. rajesh@example.com" class="w-full bg-white border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary" />
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-widest text-brand-primary mb-2">Solution Required *</label>
+                  <select id="contact-solution" required class="w-full bg-white border border-slate-300 px-4 py-3 text-sm focus:outline-none focus:border-brand-primary cursor-pointer">
+                    <option value="">Select a System</option>
+                    <option value="cool">Kita Cool RO+UV Cooler-Purifier</option>
+                    <option value="ionizer">Euphoria Alkaline Water Ionizer</option>
+                    <option value="domestic">Domestic Water Purifier</option>
+                    <option value="industrial">Industrial Water Purifiers / Pre-filtration</option>
+                    <option value="stainless">Stainless Steel Custom Treatments</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-widest text-brand-primary mb-2">Your Message / Inquiry</label>
+                  <textarea id="contact-message" rows="4" placeholder="Tell us about your requirement or water source quality..." class="w-full bg-white border border-slate-300 p-4 text-sm focus:outline-none focus:border-brand-primary"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brand-primary hover:bg-brand-secondary text-white py-4 font-bold uppercase tracking-widest text-xs transition-colors duration-300 cursor-pointer">
+                  Submit Inquiry
+                </button>
+              </form>
+            </div>
+
+            <!-- Success Alert -->
+            <div id="contact-success-container" class="hidden bg-emerald-50 border border-emerald-200 p-8 text-center text-emerald-900">
+              <i data-lucide="check-circle-2" class="w-16 h-16 text-emerald-600 mx-auto mb-4 stroke-[1.5]"></i>
+              <h4 class="font-serif text-xl font-bold mb-2">Inquiry Received!</h4>
+              <p id="contact-success-msg" class="text-sm font-light leading-relaxed mb-6">
+                Thank you! We will get back to you shortly.
+              </p>
+              <button id="contact-reset-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-widest px-6 py-2.5 transition-colors cursor-pointer">
+                Submit Another Inquiry
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white pt-24 pb-12 relative overflow-hidden border-t border-brand-secondary">
+      <div class="absolute inset-0 bg-mandala-pattern opacity-[0.03] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-slate-800">
+          
+          <div class="lg:col-span-4">
+            <img src="/logo-1.png" alt="Kita Systems Logo" class="h-14 w-auto filter brightness-0 invert opacity-90 mb-6" />
+            <p class="text-slate-400 font-light text-sm leading-relaxed mb-6">
+              India's pioneering manufacturer of heavy-gauge food-grade stainless steel purification systems. Engineered for durability, hygiene, and chemical-free safety.
+            </p>
+            <div class="flex gap-4">
+              <a href="#" class="w-10 h-10 bg-white/5 hover:bg-brand-gold hover:text-brand-primary transition-all duration-300 flex items-center justify-center border border-white/10" aria-label="Facebook"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+              <a href="#" class="w-10 h-10 bg-white/5 hover:bg-brand-gold hover:text-brand-primary transition-all duration-300 flex items-center justify-center border border-white/10" aria-label="Twitter"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+              <a href="#" class="w-10 h-10 bg-white/5 hover:bg-brand-gold hover:text-brand-primary transition-all duration-300 flex items-center justify-center border border-white/10" aria-label="Instagram"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+              <a href="#" class="w-10 h-10 bg-white/5 hover:bg-brand-gold hover:text-brand-primary transition-all duration-300 flex items-center justify-center border border-white/10" aria-label="Linkedin"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3">
+            <h3 class="text-brand-gold font-bold tracking-widest uppercase text-xs mb-6">Purification Solutions</h3>
+            <ul class="space-y-3.5 text-sm font-light text-slate-400">
+              <li><a href="#products" class="hover:text-white transition-colors">Kita Cool RO+UV Cooler-Purifier</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Euphoria Alkaline Ionizer</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Compact Domestic Water Purifiers</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Industrial Sand Filters</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Iron & Manganese Filtration</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Hardness Water Softeners</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h3 class="text-brand-gold font-bold tracking-widest uppercase text-xs mb-6">Core Navigation</h3>
+            <ul class="space-y-3.5 text-sm font-light text-slate-400">
+              <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+              <li><a href="#story" class="hover:text-white transition-colors">Our Story</a></li>
+              <li><a href="#products" class="hover:text-white transition-colors">Products & Range</a></li>
+              <li><a href="#savings-calculator" class="hover:text-white transition-colors">Savings Calculator</a></li>
+              <li><a href="#technology" class="hover:text-white transition-colors">Our Technology</a></li>
+              <li><a href="#contact" class="hover:text-white transition-colors">Contact Support</a></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-3">
+            <h3 class="text-brand-gold font-bold tracking-widest uppercase text-xs mb-6">Core Verification</h3>
+            <div class="space-y-4">
+              <div class="flex items-center gap-3 bg-white/5 border border-white/10 p-3">
+                <i data-lucide="award" class="text-brand-gold w-6 h-6 shrink-0"></i>
+                <div class="text-[11px] leading-snug">
+                  <strong class="font-bold block text-slate-100 uppercase tracking-wider">ISO 9001:2015</strong>
+                  <span class="text-slate-400 font-light">Certified Manufacturing</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 bg-white/5 border border-white/10 p-3">
+                <i data-lucide="shield-check" class="text-brand-gold w-6 h-6 shrink-0"></i>
+                <div class="text-[11px] leading-snug">
+                  <strong class="font-bold block text-slate-100 uppercase tracking-wider">100% Food-Grade</strong>
+                  <span class="text-slate-400 font-light">Lead-Free SS 304 Vessels</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-light text-slate-500">
+          <p>© 2026 KITA Systems India Private Limited. All Rights Reserved.</p>
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+            <a href="#" class="hover:text-white transition-colors">Partner Portal</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Floating System Comparison Sticky Bar -->
+    <div id="compare-sticky-bar" class="hidden fixed bottom-0 inset-x-0 bg-brand-primary border-t border-brand-secondary text-white py-4 px-6 z-50 shadow-2xl">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex items-center gap-4 flex-wrap justify-center">
+          <span class="text-brand-gold font-bold tracking-widest uppercase text-xs flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-gold animate-pulse"></span>
+            Product Comparison Active (<span id="compare-count">0</span>/3)
+          </span>
+          <div id="compare-items-list" class="flex gap-2">
+            <!-- Filled dynamically -->
+          </div>
+        </div>
+        <div class="flex gap-3">
+          <button id="compare-clear-btn" class="px-4 py-2.5 text-xs font-bold uppercase tracking-widest hover:text-brand-gold transition-colors text-slate-300 cursor-pointer">
+            Clear All
+          </button>
+          <button id="compare-launch-btn" class="bg-brand-gold hover:bg-amber-500 text-brand-primary px-6 py-2.5 text-xs font-bold uppercase tracking-widest transition-colors duration-300 cursor-pointer">
+            Compare Systems Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- System Comparison Modal Dialog -->
+    <div id="compare-modal" class="hidden fixed inset-0 bg-brand-dark/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+      <div class="bg-white border-2 border-brand-primary max-w-5xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-10 relative shadow-2xl">
+        <button id="compare-modal-close" class="absolute top-6 right-6 p-2 text-brand-primary hover:text-brand-gold transition-colors cursor-pointer" title="Close Modal">
+          <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+
+        <div class="mb-8">
+          <span class="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm block mb-1">Side-By-Side Parameters</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-primary">Water Treatment Systems Comparison</h3>
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200">
+          <table class="w-full text-left border-collapse" id="compare-table">
+            <!-- Dynamic columns created by JavaScript -->
+          </table>
+        </div>
+
+        <div class="mt-8 text-right">
+          <button id="compare-modal-close-btn" class="bg-slate-100 hover:bg-slate-200 text-brand-primary px-6 py-3 text-xs font-bold uppercase tracking-widest transition-colors cursor-pointer">
+            Close Comparison
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Specsheet Modal -->
+    <div id="details-modal" class="hidden fixed inset-0 bg-brand-dark/70 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+      <div class="bg-white border-2 border-brand-primary max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-10 relative shadow-2xl">
+        <button id="details-modal-close" class="absolute top-6 right-6 p-2 text-brand-primary hover:text-brand-gold transition-colors cursor-pointer" title="Close details modal">
+          <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+
+        <div class="grid md:grid-cols-12 gap-10 mt-4">
+          <!-- Image -->
+          <div class="md:col-span-5">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100 border border-slate-200 mb-6">
+              <img id="details-img" src="" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="bg-brand-primary/5 p-4 border border-brand-primary/10">
+              <h5 class="font-bold text-brand-primary text-xs uppercase tracking-widest mb-2 flex items-center gap-1">
+                <i data-lucide="award" class="w-4 h-4 text-brand-gold"></i>
+                Kita Quality Certified
+              </h5>
+              <p class="text-slate-600 text-[11px] font-light leading-relaxed">
+                This system is manufactured under rigid ISO 9001:2015 specifications. Uses certified heavy-gauge food-grade SS 304 vessels, ensuring absolute non-toxicity and chemical inertness.
+              </p>
+            </div>
+          </div>
+
+          <!-- Specs Table -->
+          <div class="md:col-span-7">
+            <span id="details-tagline" class="text-brand-gold font-bold tracking-widest uppercase text-xs block mb-1">TAGLINE</span>
+            <h3 id="details-title" class="font-serif text-2xl sm:text-3xl font-bold text-brand-primary mb-3">TITLE</h3>
+            <div class="w-10 h-1 bg-brand-gold mb-6"></div>
+            
+            <p id="details-desc" class="text-slate-600 font-light text-sm mb-6 leading-relaxed">DESC</p>
+
+            <h4 class="text-xs font-bold uppercase tracking-wider text-brand-primary mb-4 border-b border-slate-100 pb-2 flex items-center gap-2">
+              <i data-lucide="file-text" class="w-4 h-4 text-brand-gold"></i>
+              Technical Specifications Datasheet
+            </h4>
+
+            <div id="details-specs-list" class="space-y-3.5 text-xs text-slate-700 font-light mb-8 font-medium">
+              <!-- Dynamically populated rows -->
+            </div>
+
+            <div class="flex gap-4 border-t border-slate-100 pt-6">
+              <button id="details-quote-btn" class="bg-brand-primary hover:bg-brand-secondary text-white px-8 py-3.5 text-xs font-bold uppercase tracking-widest transition-colors flex-1 cursor-pointer font-semibold">
+                Request Engineering Quote
+              </button>
+              <button id="details-close-btn" class="bg-slate-100 hover:bg-slate-200 text-brand-primary px-6 py-3.5 text-xs font-bold uppercase tracking-widest transition-colors cursor-pointer font-semibold">
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Script Entry Point -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
