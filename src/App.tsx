@@ -9,7 +9,7 @@ import {
   Droplet, ShieldCheck, Leaf, Play, Phone, Mail, MapPin, 
   Menu, X, ArrowRight, CheckCircle2, ChevronRight, 
   Facebook, Twitter, Instagram, Linkedin, Activity,
-  Globe, BarChart3, Settings, HelpCircle, Sparkles, Award, Tool
+  Globe, BarChart3, Settings, HelpCircle, Sparkles, Award
 } from 'lucide-react';
 
 const SLIDES = [
@@ -113,6 +113,49 @@ const PRODUCTS = [
   }
 ];
 
+const KITA_COOL_PILLARS = [
+  {
+    id: 0,
+    number: "01",
+    title: "The First of Its Kind in India",
+    short: "Integrated RO, UV, Alkaline & Cooling",
+    desc: "The Kita Cool RO+UV storage water cooler-purifier combines RO, UV, and alkaline purification with built-in cooling and storage — a combination that, until now, hasn't existed in the Indian market in one unit.",
+    subDesc: "It's not just a new feature set. It's a different standard for what a workplace water solution should do.",
+    specs: ["Integrated RO + UV + Alkaline", "Built-in Compressor Cooling", "Sleek Single-Cabinet Design"],
+    bgImage: "https://images.unsplash.com/photo-1548811579-017fc2a7268b?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    id: 1,
+    number: "02",
+    title: "Engineered for Real Water, Not Lab Water",
+    short: "7-Stage Purification for Tap & Borewell",
+    desc: "Kita Cool's 7-stage purification process is built to handle what actually comes out of Indian taps and borewells: hardness, high TDS, heavy metals like arsenic, lead, and mercury, plus the pathogens that slip past lower-grade filters.",
+    subDesc: "The result is water that's both chemically and microbiologically safe — and that actually tastes the way water should.",
+    specs: ["Removes Arsenic, Lead, Mercury", "Reduces high TDS & Hardness", "Chemical & Pathogen-free water"],
+    bgImage: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    id: 2,
+    number: "03",
+    title: "Components That Match the Promise",
+    short: "Sized for Real Continuously Demanding Use",
+    desc: "Every purification and filtration module inside Kita Cool uses high-grade components sized for real demand — not a stripped-down version built to hit a price point.",
+    subDesc: "That means consistent performance even under higher-capacity use, and meaningfully less scale buildup when the water is heated.",
+    specs: ["Commercial-Grade Filter Sizing", "Anti-Scale Heating protection", "Consistent Peak Capacity output"],
+    bgImage: "https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    id: 3,
+    number: "04",
+    title: "Backed, Not Just Sold",
+    short: "Nationwide On-Site Service Network",
+    desc: "Kita Cool is supported by a nationwide service network and built on years of manufacturing experience. We understand that a commercial facility requires constant uptime.",
+    subDesc: "When you choose it for your workplace, you're choosing a system — and a team — that stands behind it after the sale.",
+    specs: ["Nationwide Direct Support", "Expert On-Site Technicians", "10+ Years Manufacturing Base"],
+    bgImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
+  }
+];
+
 const FAQS = [
   {
     q: "Why does Kita use stainless steel instead of plastic or FRP?",
@@ -137,6 +180,7 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
+  const [activeKitaCoolTab, setActiveKitaCoolTab] = useState(0);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -355,7 +399,7 @@ export default function App() {
                 <div className="w-10 h-px bg-brand-gold"></div>
               </div>
               <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-primary mb-8 leading-tight">
-                KITA (北) Represents Direction, Guidance, and Innovation.
+                KITA is Japanese for "happiness." It's not a tagline — it's the standard we hold every product to.
               </h2>
               
               <div className="space-y-6 text-slate-600 font-light text-base sm:text-lg leading-relaxed">
@@ -374,6 +418,131 @@ export default function App() {
               </div>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      {/* Why Kita Cool Interactive Section */}
+      <section id="why-kitacool" className="py-24 bg-gradient-to-br from-brand-primary to-[#0c162b] text-white relative overflow-hidden">
+        {/* Abstract visual background elements */}
+        <div className="absolute inset-0 bg-mandala-pattern opacity-[0.04] pointer-events-none"></div>
+        <div className="absolute -left-32 -top-32 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div className="absolute -right-32 -bottom-32 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+          
+          {/* Section Header */}
+          <div className="max-w-3xl mb-16">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="text-brand-gold font-bold tracking-widest uppercase text-xs sm:text-sm">
+                A New Standard For Workplace Water
+              </span>
+              <div className="w-10 h-px bg-brand-gold"></div>
+            </div>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
+              Why Kita Cool
+            </h2>
+            <p className="text-slate-300 font-light text-base sm:text-lg max-w-2xl">
+              The Kita Cool RO+UV storage water cooler-purifier is not just a new feature set. It's a different standard for what a workplace water solution should do.
+            </p>
+          </div>
+
+          {/* Interactive Feature Tabs & Content Card */}
+          <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+            
+            {/* Left Side: Navigation Tabs */}
+            <div className="lg:col-span-5 flex flex-col gap-4">
+              {KITA_COOL_PILLARS.map((pillar, idx) => (
+                <button
+                  key={pillar.id}
+                  onClick={() => setActiveKitaCoolTab(idx)}
+                  className={`w-full text-left p-6 border-l-4 transition-all duration-300 flex items-start gap-4 ${
+                    activeKitaCoolTab === idx
+                      ? "bg-white/5 border-brand-gold shadow-md"
+                      : "border-transparent hover:bg-white/5 hover:border-slate-500/30"
+                  }`}
+                >
+                  <span className={`font-mono text-sm font-bold tracking-widest ${
+                    activeKitaCoolTab === idx ? "text-brand-gold" : "text-slate-400"
+                  }`}>
+                    {pillar.number}
+                  </span>
+                  <div>
+                    <h3 className={`font-serif text-lg sm:text-xl font-bold mb-1 ${
+                      activeKitaCoolTab === idx ? "text-white" : "text-slate-300"
+                    }`}>
+                      {pillar.title}
+                    </h3>
+                    <p className="text-slate-400 text-xs sm:text-sm font-light line-clamp-1 font-sans">
+                      {pillar.short}
+                    </p>
+                  </div>
+                </button>
+              ))}
+            </div>
+
+            {/* Right Side: Animated Detailed Content Display Card */}
+            <div className="lg:col-span-7 flex">
+              <div className="bg-white/5 border border-slate-700/50 p-8 sm:p-12 w-full flex flex-col justify-between relative overflow-hidden">
+                <AnimatePresence mode="wait">
+                  <motion.div
+                    key={activeKitaCoolTab}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    exit={{ opacity: 0, x: -20 }}
+                    transition={{ duration: 0.4 }}
+                    className="space-y-8 flex flex-col justify-between h-full"
+                  >
+                    <div>
+                      {/* Top Decorative Tag & Number */}
+                      <div className="flex justify-between items-center mb-6">
+                        <span className="text-brand-gold text-[10px] font-bold uppercase tracking-widest px-3 py-1 bg-brand-gold/10 inline-block border border-brand-gold/20 font-sans">
+                          {KITA_COOL_PILLARS[activeKitaCoolTab].short}
+                        </span>
+                        <span className="font-mono text-3xl font-bold text-slate-500/50">
+                          {KITA_COOL_PILLARS[activeKitaCoolTab].number}
+                        </span>
+                      </div>
+
+                      {/* Heading */}
+                      <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight">
+                        {KITA_COOL_PILLARS[activeKitaCoolTab].title}
+                      </h3>
+
+                      {/* Description */}
+                      <div className="space-y-4 text-slate-300 font-light text-base sm:text-lg leading-relaxed font-sans">
+                        <p>{KITA_COOL_PILLARS[activeKitaCoolTab].desc}</p>
+                        {KITA_COOL_PILLARS[activeKitaCoolTab].subDesc && (
+                          <p className="border-l-2 border-brand-gold pl-4 italic text-brand-gold/90 text-sm sm:text-base">
+                            {KITA_COOL_PILLARS[activeKitaCoolTab].subDesc}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Features checklist or Specs Grid */}
+                    <div className="border-t border-slate-700/50 pt-8 mt-8">
+                      <h4 className="text-xs uppercase tracking-widest font-bold text-slate-400 mb-4 font-mono">
+                        Key Performance Indicators:
+                      </h4>
+                      <div className="grid sm:grid-cols-3 gap-4">
+                        {KITA_COOL_PILLARS[activeKitaCoolTab].specs.map((spec, sIdx) => (
+                          <div key={sIdx} className="bg-[#122244] border border-slate-700/30 p-4 relative group hover:border-brand-gold/30 transition-colors duration-300">
+                            <CheckCircle2 className="w-5 h-5 text-brand-gold mb-2" />
+                            <p className="text-xs font-semibold text-slate-200 leading-tight font-sans">
+                              {spec}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                  </motion.div>
+                </AnimatePresence>
+              </div>
+            </div>
+
+          </div>
+
         </div>
       </section>
 
