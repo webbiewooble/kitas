@@ -4,8 +4,35 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kita Systems India | Advanced Stainless Steel Water Treatment</title>
-    <!-- Tailwind CSS -->
-    <link rel="stylesheet" href="/src/index.css" />
+    <!-- Playfair Display and Plus Jakarta Sans Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#3c3c8c',
+              'brand-secondary': '#202090',
+              'brand-dark': '#040404',
+              'brand-light': '#f4f4fa',
+              'brand-accent': '#9b9be0',
+              'brand-gold': '#d97706',
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .bg-mandala-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233c3c8c' fill-opacity='0.05'%3E%3Cpath d='M30 60C13.431 60 0 46.569 0 30S13.431 0 30 0s30 13.431 30 30-13.431 30-30 30zm0-4c14.359 0 26-11.641 26-26S44.359 4 30 4 4 15.641 4 30s11.641 26 26 26zm0-12c7.732 0 14-6.268 14-14S37.732 16 30 16 16 22.268 16 30s6.268 14 14 14z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      }
+    </style>
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
   </head>
@@ -40,7 +67,7 @@
     <header class="sticky top-0 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100 z-40 py-4">
       <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
         <a href="#home" class="flex items-center gap-3 group">
-          <img src="/logo-1.png" alt="Kita Systems Logo" class="h-12 w-auto transition-transform duration-300 group-hover:scale-105" />
+          <img src="logo-1.png" alt="Kita Systems Logo" class="h-12 w-auto transition-transform duration-300 group-hover:scale-105" />
         </a>
 
         <!-- Desktop Navigation -->
@@ -513,7 +540,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-slate-800">
           
           <div class="lg:col-span-4">
-            <img src="/logo-1.png" alt="Kita Systems Logo" class="h-14 w-auto filter brightness-0 invert opacity-90 mb-6" />
+            <img src="logo-1.png" alt="Kita Systems Logo" class="h-14 w-auto filter brightness-0 invert opacity-90 mb-6" />
             <p class="text-slate-400 font-light text-sm leading-relaxed mb-6">
               India's pioneering manufacturer of heavy-gauge food-grade stainless steel purification systems. Engineered for durability, hygiene, and chemical-free safety.
             </p>
